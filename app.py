@@ -1,6 +1,6 @@
 import pandas as pd
 import pickle
-import tensorflow as tf
+#import tensorflow as tf
 from tensorflow.keras.models import load_model
 import numpy as np
 from sklearn.preprocessing import StandardScaler, LabelEncoder, OneHotEncoder
